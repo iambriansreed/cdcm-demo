@@ -1,9 +1,11 @@
 {
     "name": "Brian Reed",
     "role": [
-        "Organizer"
+        "Organizer",
+        "Volunteer"
     ],
     "job": "Developer, Designer",
     "website": "https://github.com/iambriansreed",
-    "years": "1980 to Present"
+    "years": "1980 to Present",
+    "company": "CDCM"
 }
