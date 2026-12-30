@@ -1,5 +1,5 @@
 ---
-title: Code of conduct
+title: Code of Conduct
 description: What we expect from everyone at the conference.
 ---
 
